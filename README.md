@@ -67,6 +67,7 @@ Designed to help researchers and practitioners explore, compare, and build state
 
 | Name | Title | Venue | Date | Code | Demo |
 | ---- | ----- | ----- | ---- | ---- | ---- |
+| Wasserstein-VQ | [Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework](https://arxiv.org/abs/2607.15933) ![GitHub Repo stars](https://img.shields.io/github/stars/VQ-Research/Wasserstein-VQ?style=social) | arXiv | 2026/07/17 | [Github](https://github.com/VQ-Research/Wasserstein-VQ) | -    |
 | Emu3.5 | [Emu3.5: Native Multimodal Models are World Learners](https://arxiv.org/abs/2510.26583) ![GitHub Repo stars](https://img.shields.io/github/stars/baaivision/Emu3.5?style=social) | arXiv | 2025/10/30 | [Github](https://github.com/baaivision/Emu3.5) | -    |
 | Uni-X | [Uni-X: Mitigating Modality Conflict with a Two-End-Separated Architecture for Unified Multimodal Models](https://arxiv.org/abs/2509.24365) ![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/Uni-X?style=social) | ICLR | 2025/09/29 | [Github](https://github.com/CURRENTF/Uni-X) | -    |
 | OneCat | [OneCAT: Decoder-Only Auto-Regressive Model for Unified Understanding and Generation](https://arxiv.org/abs/2509.03498) ![GitHub Repo stars](https://img.shields.io/github/stars/onecat-ai/OneCAT?style=social) | arXiv | 2025/09/03 | [Github](https://github.com/onecat-ai/OneCAT) | -    |
